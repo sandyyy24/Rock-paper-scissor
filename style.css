@@ -1,0 +1,262 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.container{
+  background: linear-gradient(135deg, rgb(124, 163, 248), rgb(16, 56, 158));
+  height: 570px;
+  width: 40%;
+  min-width: 600px;
+  display: flex;
+  flex-direction: column;
+  margin: 10% 10px;
+  padding:  10px;
+  align-items: center;
+  border-radius: 10px;
+  position: relative;
+}
+
+h2{
+  font-size: 30px;
+  margin-top: 20px;
+}
+
+#playBtn{
+  width:200px;
+  height: 50px;
+  border: none;
+  background-color: #fff;
+  border-radius: 15px;
+  font-size: 25px;
+  font-weight: 600;
+  margin-top: 100px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+#playBtn:hover{
+  background: #312f2f;
+  color: #fff ;
+}
+
+#you_won, #you_lost, #tied{
+  font-size: 30px;
+  margin: 20px 0;
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+
+#you_won{
+  background-color: rgb(51, 142, 51);
+  display: none;
+}
+
+#you_lost{
+  background-color: red;
+  display: none;
+}
+
+#tied{
+  background-color: #fff;
+  color: #000;
+  display: none;
+}
+
+.rounds{
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+#game_container{
+  display: none;
+  flex-direction: column;
+  align-items: center;
+}
+
+.button_container{
+  margin-top: 20px;
+}
+
+.button_container button{
+  margin: 20px 20px;
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  cursor: pointer;
+}
+
+.button_container button:hover{
+  background: #312f2f;
+}
+
+#result_container{
+  display: none;
+}
+
+#selection, #result{
+  width:auto;
+  background: rgb(242, 246, 242);
+  padding: 5px 20px;
+  font-size: 20px;
+  color:#000;
+  border-radius: 5px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+#result{
+  color: #fff;
+}
+
+#score_container{
+  display: none;
+  justify-content: space-evenly;
+  position: absolute;
+  bottom: 15px;
+}
+
+#score_container p{
+  margin: 0 70px;
+  font-size: 25px;
+}
+
+#restart{
+  width:200px;
+  height: 50px;
+  border: none;
+  background-color: #fff;
+  border-radius: 15px;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+#restart:hover{
+  background-color: #312f2f;
+  color: #fff;
+}
+
+#game_over_container{
+  display: none;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+
+}
+
+#game_over{
+  font-size: 30px;
+  font-weight: 600;
+  color: #000;
+  background: #fff;
+  padding: 10px 30px;
+  border-radius: 15px;
+  margin-top:50px;
+}
+
+#final_score, #Final_result{
+  font-size: 30px;
+  margin: 15px 0;
+}
+
+#Final_result{
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+
+
+@media screen and (max-width: 650px){
+  .container{
+    width:95%;
+    min-width: unset;
+    height: auto;
+    min-height: 520px;
+    margin: 20px auto;
+    padding: 15px 10px 70px 10px;
+  }
+
+  h2{
+    font-size: 22px;
+    text-align: center;
+  }
+
+  #plaBtn{
+    width:160;
+    height: 455px;
+    font-size: 20px;
+    margin-top: 80px;
+  }
+
+  .button_container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+  }
+
+  .button_container button{
+    width: 85px;
+    height: 85px;
+    margin: 10px 5px;
+  }
+
+  .button_container button img{
+    width: 80%;
+  }
+
+  #you_won, #you_lost, #tied{
+    font-size: 22px;
+    margin: 15px 0;
+  }
+
+  #selection, #result{
+    font-size: 16px;
+    padding: 8px 12px;
+    margin: 10px 0;
+  }
+
+  #score_container{
+    width: 100%;
+    left: 0;
+    padding: 0 15px;
+  }
+
+  #score_container p{
+    margin: 0;
+    font-size: 18px;
+  }
+
+  #game_over{
+    font-size: 24px;
+    margin-top: 30px;
+    padding: 10px 20px;
+  }
+
+  #final_score, #final_result{
+    font-size: 22px;
+    text-align: center;
+  }
+
+  #restart{
+    width:170px;
+    height:45px;
+    font-size: 18px;
+  }
+
+
+}
